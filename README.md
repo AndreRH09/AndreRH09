@@ -51,22 +51,6 @@ Desarrollo de aplicaciones multiplataforma con enfoque en arquitectura limpia, e
 
 ---
 
-## Proyectos
-
-### ParkFlow – Marketplace de Estacionamiento P2P
-P2P private parking marketplace desarrollado para Arequipa. Aplicación full-stack que conecta propietarios de espacios de estacionamiento con usuarios que necesitan parqueo.
-
-**Tecnologías**: Flutter Web, Next.js, Supabase (PostGIS), Google Maps, TypeScript  
-**Repositorio**: [github.com/AndreRH09/parkflow](https://github.com/AndreRH09/parkflow)
-
-### PanicShield2.0
-[github.com/AndreRH09/PanicShield2.0](https://github.com/AndreRH09/PanicShield2.0)
-
-### AppEdificaciones
-[github.com/AndreRH09/AppEdificaciones](https://github.com/AndreRH09/AppEdificaciones)
-
----
-
 ## Experiencia Profesional
 
 **Freelance Full-Stack Developer**  
@@ -92,13 +76,6 @@ Desarrollo en colaboración con Frank (propietario del repositorio) para empresa
 - Endpoint Security
 - Network Defense
 - Cyber Threat Management
-
-**Agile & Business**
-- Scrum Foundation Professional Certification (SFPC™)
-- Business Model Canvas Essentials Professional Certification (BMCEPC™)
-- Business Intelligence Foundation Professional Certification (BIFPC™)
-- Lean Six Sigma White Belt (LSSWBPC™)
-- Digital Marketing Professional Certificate (DMPC™)
 
 [Ver todas las certificaciones en Credly →](https://www.credly.com/users/andre-renzo-anazco-huamanquispe)
 
